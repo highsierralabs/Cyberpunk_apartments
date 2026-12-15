@@ -63,4 +63,4 @@ None.
 
 ## 12. Outcomes and retrospective
 
-Foundation preview, build tools and check interfaces ready. The short feasibility encode is not a production release fixture. Use the actual integrated files as the known-good set before planted faults.
+Foundation preview, build tools and check interfaces ready. The short feasibility encode is not a production release fixture. At 23:58 UTC an isolated 10-card fixture exercise passed all five scripts/release.mjs cases including a real 2160-frame decode. Checked a transition and zoom on the cards. These cards verify tooling only. Use the actual integrated files as the known-good set before planted faults.

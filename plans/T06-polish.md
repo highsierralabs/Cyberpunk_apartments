@@ -45,6 +45,7 @@ Rebuild in task scratch with fixed inputs. Preserve known-good results until rep
 ## 8. Progress
 
 - [x] 2026-12-15 Defined scope for approval.
+- [x] 2026-12-15 Opened list from isolated preview renders. T01 preview0 clips roof at its top, preview1 crosses lower door numbers with a handrail. Preserve the rooftop silhouette and move the landing lens upstairs. T03 signs1 cuts leftmost bubbles. Keep all whiskers and emitter rings in the full koi view. Check the pale fin lines for lost detail after bloom. T00 fixture shows strong pixel noise on large surfaces. Check legibility at viewing distance.
 - [ ] M1
 - [ ] M2 and acceptance
 

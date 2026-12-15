@@ -56,7 +56,6 @@ Only the orchestrator writes this record. Read go-codex-go, [the design](../arch
 
 | Design | Tag | Approved | The operator's words |
 |---|---|---|---|
-
 | 1 | `cyberpunk-apartments-design-1` | 2026-12-15 23:49:20 UTC, first reading after reply | Design 1 ratified. Proceed. |
 
 ## Clock
@@ -67,12 +66,10 @@ Only the orchestrator writes this record. Read go-codex-go, [the design](../arch
 | 23:34:13 | Private remote, governance and feasibility probes | 4 | 3% |
 | 23:35:12 | Tool pins and evidence register | 5 | unavailable at boundary |
 | 23:38:06 | Eight plans passed ownership check | 7 | 3% |
-
 | 23:49:20 | Ratified | 8 | 3% |
-
 | 23:53:36 | T00 Fixture reopened, bad timing assertion rejected. Task and gate passed. Production media checks deferred until integration. | 12 | 3% |
-
 | 23:56:32 | T04 Sound mix and muted-stem comparison passed. Scene work under way. | 15 | 3% |
+| 23:59:30 | T00 Full-length scratch timeline and compositor probes passed. | 18 | 4% |
 
 **Waits on the operator**
 
@@ -89,8 +86,7 @@ operator's answer word for word.
 
 | Id | Raised | Agreed item | What | State | Design tag after |
 |---|---|---|---|---|---|
-| I-01 | 23:33:00 | Blender resolved the unsaved swatch path at the drive root. | One scratch PNG, one extra render. | Verified creation times and size, returned the PNG to project scratch, removed the empty directory, and re-rendered with an absolute path from the script. |
-| I-02 | By 23:33:58 | Original street recording download returned HTTP 429. | One extra request. | Same Commons original with download=1 returned 200 and decoded. |
+No design changes.
 
 ## Reviews
 
@@ -114,16 +110,14 @@ say in. One line each, with where the reasoning is.
 | Date | Decision | Where it is recorded |
 |---|---|---|
 | 2026-12-15 | Copied the repo-local noreply identity from the authorized Git_Governance kit, keeping unrelated projects untouched. | Kickoff and adoption |
-
 | 2026-12-15 | Select rain, café and street excerpts from Commons and change acoustic perspective over the cut. | T04 and sound/sources.json |
 
 ## Incidents
 
 | Id | When | What happened | What it cost | How it stands |
 |---|---|---|---|---|
-
-None so far.
-
+| I-01 | 23:33:00 | Blender resolved the unsaved swatch path at the drive root. | One scratch PNG, one extra render. | Verified creation times and size, returned the PNG to project scratch, removed the empty directory, and re-rendered with an absolute path from the script. |
+| I-02 | By 23:33:58 | Original street recording download returned HTTP 429. | One extra request. | Same Commons original with download=1 returned 200 and decoded. |
 | I-03 | 23:55:27 | Café source timestamps regressed during extraction. | One re-extraction. | Reset timestamps from decoded samples, passed under -xerror. |
 
 ## Resumptions
