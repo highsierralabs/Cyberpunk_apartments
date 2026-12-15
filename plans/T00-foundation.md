@@ -1,0 +1,65 @@
+---
+id: T00-foundation
+title: Scene kit and verification
+status: draft
+depends_on: []
+owns: [package.json, package-lock.json, toolchain.lock.json, scripts/**, contracts/**, kit/**]
+reads: [architecture.md, AGENTS.md]
+updated: 2026-12-15
+---
+
+# T00 — Scene kit and verification
+
+## 1. Purpose
+
+Set the physical scale, palette and interfaces that let separate artists compose a single corner. Provide independent previews and checks.
+
+## 2. Context and orientation
+
+Read AGENTS.md and architecture.md §§1–6 before work. Focus on the common scene and file interfaces. Start only after design approval.
+
+## 3. Scope
+
+Write only package.json, package-lock.json, toolchain.lock.json, scripts/**, contracts/**, kit/**, this plan and task scratch. Work in `.scratch/T00/`. No unrelated assets, global settings or git writes.
+
+## 4. Interfaces
+
+Define and freeze the relevant layout, scene, shot and delivery interfaces in architecture.md §4. Expose isolated checks for every task and keep production checks independent of work in progress.
+
+## 5. Plan of work
+
+**M1.** Build a fixture with glass, a pixel swatch, a rain-slick curb and a scale figure. Demonstrate a local render and a second open of the saved fixture.
+
+**M2.** Freeze geometry, zone and media contracts. Exercise the per-plan runner, gate and production verifier on known good and broken fixtures. Give the orchestrator stable case IDs.
+
+## 6. Validation and acceptance
+
+Start with `node scripts/plans-check.mjs --unowned` and exercise `node scripts/task.mjs T00` before registration. Fixture opens and renders. The bad copy fails for a documented reason. The two gates resolve only owned inputs.
+
+Record visual evidence and any uncertainty in what was inspected. Do not infer artistic quality from successful execution.
+
+## 7. Idempotence and recovery
+
+Rebuild in task scratch with fixed inputs. Preserve known-good results until replacements have been checked. Keep failed evidence. Report blocked contracts or two failed repairs to the same behavior.
+
+## 8. Progress
+
+- [x] 2026-12-15 Pinned the installed stack and copied the supplied runners.
+- [ ] M1
+- [ ] M2 and acceptance
+
+## 9. Surprises and discoveries
+
+The Blender scratch probe needed script-relative absolute paths. See I-01.
+
+## 10. Decision log
+
+2026-12-15 — Use bundled Python and Node built-ins to minimize installation.
+
+## 11. Contract change requests
+
+None.
+
+## 12. Outcomes and retrospective
+
+Pending acceptance.
