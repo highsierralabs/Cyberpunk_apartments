@@ -57,6 +57,8 @@ Only the orchestrator writes this record. Read go-codex-go, [the design](../arch
 | Design | Tag | Approved | The operator's words |
 |---|---|---|---|
 
+| 1 | `cyberpunk-apartments-design-1` | 2026-12-15 23:49:20 UTC, first reading after reply | Design 1 ratified. Proceed. |
+
 ## Clock
 
 | UTC | Unit | Active minutes, rounded | Weekly used |
@@ -66,7 +68,11 @@ Only the orchestrator writes this record. Read go-codex-go, [the design](../arch
 | 23:35:12 | Tool pins and evidence register | 5 | unavailable at boundary |
 | 23:38:06 | Eight plans passed ownership check | 7 | 3% |
 
+| 23:49:20 | Ratified | 8 | 3% |
+
 **Waits on the operator**
+
+Design 1 requested by 23:38:37, ratification observed at 23:49:20. Deduct 640 seconds from 23:38:40 after the last independent check to the first reading on return. Message timestamps unavailable.
 
 Opening questions and answer fell between 23:30:52 and 23:32:15 UTC. The exact message times were unavailable. Background research continued throughout, no idle deduction.
 

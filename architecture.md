@@ -2,7 +2,7 @@
 
 A short architectural film follows a rainlit street up to the homes above an all-night café. One editable 3D set supplies every image.
 
-Status: design 1, put to the operator for approval, not yet approved
+Status: approved by the operator, 2026-12-15, tag cyberpunk-apartments-design-1
 
 [O] observed here or specified by the operator. [W] linked source. [I] proposed or inferred. Design choices below are proposals unless marked otherwise.
 
@@ -92,7 +92,7 @@ Gate via `node scripts/gcg-evidence.mjs run gate` wraps `node scripts/gate.mjs`,
 
 ## 7. What is agreed
 
-Proposed to the operator; not yet approved. Only the operator can change these rows. Log other decisions in §9.
+Approved by the operator on 2026-12-15 (tag `cyberpunk-apartments-design-1`). Only the operator can change these rows. Log other decisions in §9.
 
 | Id | Agreed | Where |
 |---|---|---|
