@@ -1,0 +1,143 @@
+# Run log for Cyberpunk_apartments
+
+Only the orchestrator writes this record. Read go-codex-go, [the design](../architecture.md) and [plans](../plans/README.md) on resume. Times are UTC, 2026-12-15 unless dated otherwise.
+
+## Kickoff
+
+| Item | Record |
+|---|---|
+| Started | 2026-12-15 23:30:41 UTC |
+| Mode | Full at operator request. Parallel scene work and separate review. Evidence harness in observe mode. |
+| Main session model | gpt-6.3-astra per session cost reader |
+| Subagent models | No dispatch before approval. Use session defaults. |
+| Review count | One discovery, one confirmation if changed, one blocker-only repair and confirmation in reserve. Claude Code probe verified claude-opus-5-5 with ok and exit 0. |
+| Ceiling | None named |
+| Usage at start | 3% of 10,080 minutes used per Codex account tool, resets 2026-12-21 23:36:18 UTC. Session cost reader agreed. |
+| Meter | Account-wide weekly percentage. Claude allowance separate. No dollar meter. |
+| Delivery | [Private GitHub](https://github.com/highsierralabs/Cyberpunk_apartments), verified PRIVATE. No push until approved. |
+
+**Brief, verbatim**
+
+> $go-codex-go Use Blender and make a detailed cyberpunk building (neon lights, hologram advertisements, dark and brooding atmosphere) with pixel textures and low poly topography. It should be an apartment building with a stairway leading to some non-enterable apartments on the right, and a cozy coffee shop with large pane windows on the left. Be ambitious. Make it beautiful, detailed, dense. Use the workspace git_governance, set up a private remote repo, use full mode, use the evidence harness. Folder: Cyberpunk_apartments
+>
+> Build a selection of stills. Minimum 7 distinct stills including a hero, target 10 if the variety is maintained. From those build a showcase video with publicly available audio; a light rain, the murmer of people in the coffee shop, traffic noise. Each shot should be 8 seconds with dissolves, the closing shot is a zoom out to the hero shot that holds for 10 seconds.
+>
+> Do not use any code or assets from the neighboring repositories. Cyberpunk building and cyberpunk Market repos are specifically off limits. Do not open their folders, do not search their files.
+
+**Opening questions and answers**
+
+1. For Cyberpunk_apartments, which visual direction should anchor the hero shot?
+   - A rain-soaked street corner with amber café windows, teal stairs, and a giant pink holographic koi drifting above the sign
+   - A steep hillside tenement with switchback stairs, violet haze, and green botanical holograms
+   - A cutaway-style isometric city block with luminous rooftop machinery and a miniature street scene
+
+   **Answer** — A rain-soaked street corner with amber café windows, teal stairs, and a giant pink holographic koi drifting above the sign
+
+2. How inhabited should the scene feel?
+   - A few stylized patrons, a barista, and a passing umbrella silhouette, with the building as the subject
+   - No visible people, just occupied tables, lit windows, and voices from the café
+
+   **Answer** — A few stylized patrons, a barista, and a passing umbrella silhouette, with the building as the subject
+
+3. Which delivery format suits you? Both include the editable Blender scene, the stills, and the ambient soundtrack in the film.
+   - 4K widescreen stills and a 4K 24 fps MP4
+   - 4K widescreen stills and a lighter 1080p 24 fps MP4
+
+   **Answer** — 4K widescreen stills and a lighter 1080p 24 fps MP4
+
+4. For the requested full-mode workflow, I propose local commits and annotated tags, private GitHub milestone pushes, parallel Codex workers, a fresh tester, and Claude Code Opus 5.5 review of selected project files sent to Anthropic. Any restrictions?
+   - Use that workflow
+   - Keep review within Codex and skip Anthropic
+   - I’ll specify restrictions
+
+   **Answer** — Use that workflow
+
+## Design approval
+
+| Design | Tag | Approved | The operator's words |
+|---|---|---|---|
+
+## Clock
+
+| UTC | Unit | Active minutes, rounded | Weekly used |
+|---|---|---:|---:|
+| 23:30:41 | Kickoff | 0 | 3% |
+| 23:34:13 | Private remote, governance and feasibility probes | 4 | 3% |
+
+**Waits on the operator**
+
+Opening questions and answer fell between 23:30:52 and 23:32:15 UTC. The exact message times were unavailable. Background research continued throughout, no idle deduction.
+
+## Design changes
+
+Requests to change something under "What is agreed" in architecture.md. One row each, and
+a section below the table for each with: the agreed item it touches, the evidence, the
+options with what each costs and which was recommended, what was blocked meanwhile, and the
+operator's answer word for word.
+
+| Id | Raised | Agreed item | What | State | Design tag after |
+|---|---|---|---|---|---|
+| I-01 | 23:33:00 | Blender resolved the unsaved swatch path at the drive root. | One scratch PNG, one extra render. | Verified creation times and size, returned the PNG to project scratch, removed the empty directory, and re-rendered with an absolute path from the script. |
+| I-02 | By 23:33:58 | Original street recording download returned HTTP 429. | One extra request. | Same Commons original with download=1 returned 200 and decoded. |
+
+## Reviews
+
+One row per request to the reviewer, opened when the request is sent and filled in when
+it comes back, so that one which never answered is still here. "Model as reported" is read
+from the reviewing tool's own output, not from the command that was typed; "When" is the
+time the output was written, read from the file. That is the time of the file, not of the
+round's start, and copying or rewriting the file changes it: say which event a time
+belongs to, prefer the event's own record, and where none is left write "unknown".
+"Round" is numbered against the agreed count ("1 of 2"); every request has a row,
+whatever it was called, and so does a stranger's-eyes pass, marked as testing.
+
+| Round | When | What was reviewed | Reviewer | Model as reported | Findings | Confirmed | Fixed in |
+|---|---|---|---|---|---|---|---|
+
+## Decisions made for the operator
+
+Calls that did not touch what was agreed but that the operator might still have wanted a
+say in. One line each, with where the reasoning is.
+
+| Date | Decision | Where it is recorded |
+|---|---|---|
+| 2026-12-15 | Copied the repo-local noreply identity from the authorized Git_Governance kit, keeping unrelated projects untouched. | Kickoff and adoption |
+
+## Incidents
+
+| Id | When | What happened | What it cost | How it stands |
+|---|---|---|---|---|
+
+None so far.
+
+## Resumptions
+
+| When | By | From what state |
+|---|---|---|
+
+## Closeout
+
+| | |
+|---|---|
+| How the run ended | complete; complete with limits the operator approved (their DC ids); or stopped (blocked, or at the ceiling), with each commitment not met and the last commit that passed the gate, or "no commit has passed the gate" |
+| Closeout written | YYYY-MM-DD HH:MM, from the clock as this row is written. The release comes after this commit, so no finish time is written here: the tag and the push carry their own, and the closing report gives the finish as read then |
+| Active time | minutes used against the ceiling, and the idle waits on the operator taken out |
+| Review | rounds used of the count; findings counted once: there from the start, regressions of a repair, repairs that were incomplete, faults in checks |
+| Release tag | `cyberpunk-apartments-v1.0.0`, or none for a run that stopped |
+| Gate | the command and its result over the release candidate: the commit this closeout follows, with the product and the release file in place. It runs again over the closeout commit before the tag, and the closing report gives that result. For a run that stopped: the last gate result and its commit, or "no gate has passed"; there is no candidate, no further run and no tag |
+| Release checks | each check the design lists outside the gate, by its command, and its result over the release candidate; run again before the tag like the gate |
+| Evidence assessment | with the evidence harness only: the assessment's id and decision. Observe mode: it authorized nothing |
+| Usage at finish | the figure, where it was read and what it covers; a partial figure is called partial |
+| Build cost | the headline figures (elapsed and active time, API responses, output tokens, the metered cost or "not metered") and when they were taken; the tables are in `docs/BUILD.md`, "Build cost". A run that stopped before the release task gives the whole of it here |
+| Tools installed on the machine | |
+
+**Design drift** (`git diff cyberpunk-apartments-design-1 -- architecture.md`): the approved changes by
+their DC id, and the starting values that moved.
+
+**Verified, and how.**
+
+**Not verified, and why.**
+
+**Unfinished or uncertain.** Each with what would settle it.
+
+**Waiting on the operator.**
