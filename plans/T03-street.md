@@ -1,7 +1,7 @@
 ---
 id: T03-street
 title: Koi, signs and rain district
-status: draft
+status: ready
 depends_on: [T00]
 owns: [scene/street/**]
 reads: [architecture.md, AGENTS.md, contracts/**, kit/**]

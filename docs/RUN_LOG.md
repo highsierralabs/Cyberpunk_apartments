@@ -70,6 +70,8 @@ Only the orchestrator writes this record. Read go-codex-go, [the design](../arch
 
 | 23:49:20 | Ratified | 8 | 3% |
 
+| 23:53:36 | T00 Fixture reopened, bad timing assertion rejected. Task and gate passed. Production media checks deferred until integration. | 12 | 3% |
+
 **Waits on the operator**
 
 Design 1 requested by 23:38:37, ratification observed at 23:49:20. Deduct 640 seconds from 23:38:40 after the last independent check to the first reading on return. Message timestamps unavailable.

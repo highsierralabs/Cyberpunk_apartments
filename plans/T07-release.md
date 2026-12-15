@@ -1,7 +1,7 @@
 ---
 id: T07-release
 title: Showcase and release
-status: draft
+status: ready
 depends_on: [T06]
 owns: [README.md, docs/BUILD.md, docs/screenshots/**, THIRD_PARTY.md]
 reads: [architecture.md, AGENTS.md, contracts/**, kit/**]

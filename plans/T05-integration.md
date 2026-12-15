@@ -1,7 +1,7 @@
 ---
 id: T05-integration
 title: Photography and edit
-status: draft
+status: ready
 depends_on: [T01, T02, T03, T04]
 owns: [production/**, delivery/**]
 reads: [architecture.md, AGENTS.md, contracts/**, kit/**]

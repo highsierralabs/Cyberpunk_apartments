@@ -8,7 +8,7 @@ Run from the project root in PowerShell. Use only this project, the explicitly a
 
 [O] `npm install --ignore-scripts --offline --no-audit --no-fund` installs the empty dependency set. `node scripts/plans-check.mjs --unowned` checks plan structure, ownership and dependencies. `git status -sb` shows the working set.
 
-### T00 creates these [I]
+### Build commands [O for fixture, T00 and gate, I for downstream modes until exercised]
 
 - `node scripts/build.mjs fixture` for a standalone smoke render and `node scripts/build.mjs preview T01` for one module when available.
 - `node scripts/build.mjs production` to build completed modules into the scene and film at integration.

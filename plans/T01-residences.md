@@ -1,7 +1,7 @@
 ---
 id: T01-residences
 title: Apartment block and stairs
-status: draft
+status: ready
 depends_on: [T00]
 owns: [scene/residences/**]
 reads: [architecture.md, AGENTS.md, contracts/**, kit/**]

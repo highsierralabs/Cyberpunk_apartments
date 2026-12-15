@@ -1,0 +1,403 @@
+{
+  "schema": "gcg-contract/1",
+  "requirements": {
+    "source": "architecture.md"
+  },
+  "inputs": {
+    "tree": {
+      "include": [
+        "contracts/**",
+        "toolchain.lock.json",
+        "package*.json",
+        "scripts/build.mjs",
+        "scripts/task.mjs",
+        "scripts/plans-check.mjs",
+        "kit/**",
+        "scripts/gate.mjs",
+        "scripts/release.mjs",
+        "plans/**",
+        "scene/**",
+        "sound/**",
+        "production/**",
+        "delivery/**",
+        "README.md",
+        "THIRD_PARTY.md",
+        "docs/BUILD.md",
+        "docs/screenshots/**"
+      ],
+      "exclude": [
+        "**/__pycache__/**",
+        "**/*.blend1"
+      ]
+    },
+    "media": {
+      "include": [
+        "scripts/release.mjs",
+        "scripts/build.mjs",
+        "contracts/**",
+        "toolchain.lock.json",
+        "package-lock.json",
+        "delivery/**"
+      ],
+      "exclude": [
+        "**/*.blend1"
+      ]
+    },
+    "T00": {
+      "include": [
+        "contracts/**",
+        "toolchain.lock.json",
+        "package*.json",
+        "scripts/build.mjs",
+        "scripts/task.mjs",
+        "scripts/plans-check.mjs",
+        "kit/**",
+        "plans/T00-*.md"
+      ],
+      "exclude": [
+        "**/__pycache__/**",
+        "**/*.blend1"
+      ]
+    },
+    "T01": {
+      "include": [
+        "contracts/**",
+        "toolchain.lock.json",
+        "package*.json",
+        "scripts/build.mjs",
+        "scripts/task.mjs",
+        "scripts/plans-check.mjs",
+        "kit/**",
+        "plans/T01-*.md",
+        "scene/residences/**"
+      ],
+      "exclude": [
+        "**/__pycache__/**",
+        "**/*.blend1"
+      ]
+    },
+    "T02": {
+      "include": [
+        "contracts/**",
+        "toolchain.lock.json",
+        "package*.json",
+        "scripts/build.mjs",
+        "scripts/task.mjs",
+        "scripts/plans-check.mjs",
+        "kit/**",
+        "plans/T02-*.md",
+        "scene/cafe/**"
+      ],
+      "exclude": [
+        "**/__pycache__/**",
+        "**/*.blend1"
+      ]
+    },
+    "T03": {
+      "include": [
+        "contracts/**",
+        "toolchain.lock.json",
+        "package*.json",
+        "scripts/build.mjs",
+        "scripts/task.mjs",
+        "scripts/plans-check.mjs",
+        "kit/**",
+        "plans/T03-*.md",
+        "scene/street/**"
+      ],
+      "exclude": [
+        "**/__pycache__/**",
+        "**/*.blend1"
+      ]
+    },
+    "T04": {
+      "include": [
+        "contracts/**",
+        "toolchain.lock.json",
+        "package*.json",
+        "scripts/build.mjs",
+        "scripts/task.mjs",
+        "scripts/plans-check.mjs",
+        "kit/**",
+        "plans/T04-*.md",
+        "sound/**"
+      ],
+      "exclude": [
+        "**/__pycache__/**",
+        "**/*.blend1"
+      ]
+    },
+    "T05": {
+      "include": [
+        "contracts/**",
+        "toolchain.lock.json",
+        "package*.json",
+        "scripts/build.mjs",
+        "scripts/task.mjs",
+        "scripts/plans-check.mjs",
+        "kit/**",
+        "plans/T05-*.md",
+        "delivery/**",
+        "production/**"
+      ],
+      "exclude": [
+        "**/__pycache__/**",
+        "**/*.blend1"
+      ]
+    },
+    "T06": {
+      "include": [
+        "contracts/**",
+        "toolchain.lock.json",
+        "package*.json",
+        "scripts/build.mjs",
+        "scripts/task.mjs",
+        "scripts/plans-check.mjs",
+        "kit/**",
+        "plans/T06-*.md",
+        "delivery/**",
+        "production/**"
+      ],
+      "exclude": [
+        "**/__pycache__/**",
+        "**/*.blend1"
+      ]
+    },
+    "T07": {
+      "include": [
+        "contracts/**",
+        "toolchain.lock.json",
+        "package*.json",
+        "scripts/build.mjs",
+        "scripts/task.mjs",
+        "scripts/plans-check.mjs",
+        "kit/**",
+        "plans/T07-*.md",
+        "README.md",
+        "docs/BUILD.md",
+        "docs/screenshots/**",
+        "THIRD_PARTY.md"
+      ],
+      "exclude": [
+        "**/__pycache__/**",
+        "**/*.blend1"
+      ]
+    }
+  },
+  "checks": {
+    "gate": {
+      "adapter": "process",
+      "run": [
+        "node",
+        "scripts/gate.mjs"
+      ],
+      "timeout_s": 600,
+      "inputs": [
+        "tree"
+      ],
+      "subject": "source"
+    },
+    "release": {
+      "adapter": "result",
+      "run": [
+        "node",
+        "scripts/release.mjs"
+      ],
+      "subject": "artifact",
+      "artifact": "delivery/index.json",
+      "timeout_s": 540,
+      "inputs": [
+        "media"
+      ],
+      "policy": {
+        "required_cases": [
+          "inventory",
+          "scene",
+          "gallery",
+          "edit",
+          "sound"
+        ]
+      }
+    },
+    "task-T00": {
+      "adapter": "process",
+      "run": [
+        "node",
+        "scripts/task.mjs",
+        "T00"
+      ],
+      "timeout_s": 180,
+      "inputs": [
+        "T00"
+      ],
+      "subject": "source"
+    },
+    "task-T01": {
+      "adapter": "process",
+      "run": [
+        "node",
+        "scripts/task.mjs",
+        "T01"
+      ],
+      "timeout_s": 180,
+      "inputs": [
+        "T01"
+      ],
+      "subject": "source"
+    },
+    "task-T02": {
+      "adapter": "process",
+      "run": [
+        "node",
+        "scripts/task.mjs",
+        "T02"
+      ],
+      "timeout_s": 180,
+      "inputs": [
+        "T02"
+      ],
+      "subject": "source"
+    },
+    "task-T03": {
+      "adapter": "process",
+      "run": [
+        "node",
+        "scripts/task.mjs",
+        "T03"
+      ],
+      "timeout_s": 180,
+      "inputs": [
+        "T03"
+      ],
+      "subject": "source"
+    },
+    "task-T04": {
+      "adapter": "process",
+      "run": [
+        "node",
+        "scripts/task.mjs",
+        "T04"
+      ],
+      "timeout_s": 180,
+      "inputs": [
+        "T04"
+      ],
+      "subject": "source"
+    },
+    "task-T05": {
+      "adapter": "process",
+      "run": [
+        "node",
+        "scripts/task.mjs",
+        "T05"
+      ],
+      "timeout_s": 180,
+      "inputs": [
+        "T05"
+      ],
+      "subject": "source"
+    },
+    "task-T06": {
+      "adapter": "process",
+      "run": [
+        "node",
+        "scripts/task.mjs",
+        "T06"
+      ],
+      "timeout_s": 180,
+      "inputs": [
+        "T06"
+      ],
+      "subject": "source"
+    },
+    "task-T07": {
+      "adapter": "process",
+      "run": [
+        "node",
+        "scripts/task.mjs",
+        "T07"
+      ],
+      "timeout_s": 180,
+      "inputs": [
+        "T07"
+      ],
+      "subject": "source"
+    }
+  },
+  "obligations": {
+    "gate-green": {
+      "requirement": null,
+      "owner": "orchestrator",
+      "evidence": "check",
+      "check": "gate",
+      "subject": "source"
+    },
+    "inventory": {
+      "requirement": null,
+      "owner": "orchestrator",
+      "evidence": "check",
+      "check": "release",
+      "subject": "artifact",
+      "artifact": "delivery/index.json",
+      "cases": [
+        "inventory"
+      ]
+    },
+    "scene": {
+      "requirement": "R1",
+      "owner": "orchestrator",
+      "evidence": "check",
+      "check": "release",
+      "subject": "artifact",
+      "artifact": "delivery/index.json",
+      "cases": [
+        "scene"
+      ]
+    },
+    "gallery": {
+      "requirement": "R4",
+      "owner": "orchestrator",
+      "evidence": "check",
+      "check": "release",
+      "subject": "artifact",
+      "artifact": "delivery/index.json",
+      "cases": [
+        "gallery"
+      ]
+    },
+    "edit": {
+      "requirement": "R5",
+      "owner": "orchestrator",
+      "evidence": "check",
+      "check": "release",
+      "subject": "artifact",
+      "artifact": "delivery/index.json",
+      "cases": [
+        "edit"
+      ]
+    },
+    "sound": {
+      "requirement": "R6",
+      "owner": "orchestrator",
+      "evidence": "check",
+      "check": "release",
+      "subject": "artifact",
+      "artifact": "delivery/index.json",
+      "cases": [
+        "sound"
+      ]
+    }
+  },
+  "boundaries": {
+    "release": {
+      "requires": [
+        "gate-green",
+        "inventory",
+        "scene",
+        "gallery",
+        "edit",
+        "sound"
+      ]
+    }
+  }
+}

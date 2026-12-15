@@ -1,7 +1,7 @@
 ---
 id: T04-sound
 title: Field recording mix
-status: draft
+status: ready
 depends_on: [T00]
 owns: [sound/**]
 reads: [architecture.md, AGENTS.md, contracts/**, kit/**]

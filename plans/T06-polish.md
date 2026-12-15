@@ -1,7 +1,7 @@
 ---
 id: T06-polish
 title: Final art direction
-status: draft
+status: ready
 depends_on: [T05]
 owns: []
 reads: [architecture.md, AGENTS.md, contracts/**, kit/**]

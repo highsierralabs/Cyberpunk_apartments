@@ -1,7 +1,7 @@
 ---
 id: T02-cafe
 title: Coffee shop and people
-status: draft
+status: ready
 depends_on: [T00]
 owns: [scene/cafe/**]
 reads: [architecture.md, AGENTS.md, contracts/**, kit/**]
