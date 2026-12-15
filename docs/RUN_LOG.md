@@ -63,6 +63,8 @@ Only the orchestrator writes this record. Read go-codex-go, [the design](../arch
 |---|---|---:|---:|
 | 23:30:41 | Kickoff | 0 | 3% |
 | 23:34:13 | Private remote, governance and feasibility probes | 4 | 3% |
+| 23:35:12 | Tool pins and evidence register | 5 | unavailable at boundary |
+| 23:38:06 | Eight plans passed ownership check | 7 | 3% |
 
 **Waits on the operator**
 
