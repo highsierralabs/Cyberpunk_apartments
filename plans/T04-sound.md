@@ -1,7 +1,7 @@
 ---
 id: T04-sound
 title: Field recording mix
-status: ready
+status: done
 depends_on: [T00]
 owns: [sound/**]
 reads: [architecture.md, AGENTS.md, contracts/**, kit/**]
@@ -45,12 +45,12 @@ Rebuild in task scratch with fixed inputs. Preserve known-good results until rep
 ## 8. Progress
 
 - [x] 2026-12-15 Defined scope for approval.
-- [ ] M1
-- [ ] M2 and acceptance
+- [x] 2026-12-15 M1. Verified the three public-domain or CC0 source pages, hashes and decoded recordings. Inspected spectrograms and chose 90-second excerpts. Sources and processing in sound/sources.json.
+- [x] 2026-12-15 M2. node sound/mix.mjs and registered task-T04 passed (235605327Z). All files read as 48 kHz and 90 seconds. Stereo mix measured -22.6 LUFS integrated and -2.2 dBFS true peak via FFmpeg ebur128. Scratch test passed on intact copy and rejected silent sound/cafe.flac. The stereo channel difference between intact and café-muted masters over four seconds averaged -38.5, -24.3, -43.2 and -35.6 dBFS starting at seconds 3, 20, 54 and 76.
 
 ## 9. Surprises and discoveries
 
-No execution yet.
+The original café Ogg returned regressing timestamps on extraction. Rebuilt timestamps from decoded sample count and re-extracted with FFmpeg -xerror. The new excerpt succeeded with 90.000000 seconds.
 
 ## 10. Decision log
 
@@ -62,4 +62,4 @@ None.
 
 ## 12. Outcomes and retrospective
 
-Pending acceptance.
+Rebuildable sound and source records in place. Indoor and outdoor gain changes measured. No subjective listening, no verification of isolated words or individual background noises.

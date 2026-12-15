@@ -1,0 +1,38 @@
+[
+  {
+    "stem": "rain",
+    "file": "Light_Rain_Distant_Thunder_July_5th_2016.wav",
+    "author": "kvgarlic",
+    "terms": "CC0 1.0",
+    "offset": 17,
+    "sha256": "aa85a4aa26b261b8d8d9da52df3cb1c7f09aa86f5253e835ff5e15513e2451cb",
+    "filter": "highpass=f=190,lowpass=f=13300,alimiter=limit=0.65:level=false:latency=1",
+    "url": "https://commons.wikimedia.org/wiki/File:Light_Rain_Distant_Thunder_July_5th_2016.wav",
+    "accessed": "2026-12-15",
+    "duration": 90
+  },
+  {
+    "stem": "cafe",
+    "file": "Cafe_ambiance.ogg",
+    "author": "Marble Toast",
+    "terms": "CC0 1.0",
+    "offset": 437,
+    "sha256": "6360791fdcee1f64638f0fc9abd6d2c7a1aa75fd3d2b80033170a02d025099dc",
+    "filter": "asetpts=N/SR/TB,highpass=f=120,lowpass=f=8200,volume=-3dB",
+    "url": "https://commons.wikimedia.org/wiki/File:Cafe_ambiance.ogg",
+    "accessed": "2026-12-15",
+    "duration": 90
+  },
+  {
+    "stem": "traffic",
+    "file": "Sunday_in_the_city_street_noise1.ogg",
+    "author": "cori",
+    "terms": "public domain",
+    "offset": 174,
+    "sha256": "50e5eb59b296580340898f16e737f826a9fd7fef6fc45b07bb3e0318a9e58495",
+    "filter": "highpass=f=42,lowpass=f=2150,acompressor=threshold=0.047:ratio=2:attack=90:release=650",
+    "url": "https://commons.wikimedia.org/wiki/File:Sunday_in_the_city_street_noise1.ogg",
+    "accessed": "2026-12-15",
+    "duration": 90
+  }
+]
