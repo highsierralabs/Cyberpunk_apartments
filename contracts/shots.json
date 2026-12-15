@@ -1,0 +1,67 @@
+{
+  "fps": 24,
+  "hold": 240,
+  "dissolve": 24,
+  "shots": [
+    {
+      "id": "01-Gutter",
+      "hero": false,
+      "frames": 192,
+      "cafe": 0.2
+    },
+    {
+      "id": "02-Window",
+      "hero": false,
+      "frames": 192,
+      "cafe": 0.65
+    },
+    {
+      "id": "03-Barista",
+      "hero": false,
+      "frames": 192,
+      "cafe": 1
+    },
+    {
+      "id": "04-Inside",
+      "hero": false,
+      "frames": 192,
+      "cafe": 1
+    },
+    {
+      "id": "05-Koi",
+      "hero": false,
+      "frames": 192,
+      "cafe": 0.25
+    },
+    {
+      "id": "06-Stair",
+      "hero": false,
+      "frames": 192,
+      "cafe": 0.18
+    },
+    {
+      "id": "07-Landing",
+      "hero": false,
+      "frames": 192,
+      "cafe": 0.1
+    },
+    {
+      "id": "08-Balcony",
+      "hero": false,
+      "frames": 192,
+      "cafe": 0.1
+    },
+    {
+      "id": "09-Rooftop",
+      "hero": false,
+      "frames": 192,
+      "cafe": 0.04
+    },
+    {
+      "id": "10-Hero",
+      "hero": true,
+      "frames": 192,
+      "cafe": 0.32
+    }
+  ]
+}

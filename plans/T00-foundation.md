@@ -1,7 +1,7 @@
 ---
 id: T00-foundation
 title: Scene kit and verification
-status: draft
+status: in-progress
 depends_on: []
 owns: [package.json, package-lock.json, toolchain.lock.json, scripts/**, contracts/**, kit/**]
 reads: [architecture.md, AGENTS.md]
@@ -45,7 +45,8 @@ Rebuild in task scratch with fixed inputs. Preserve known-good results until rep
 ## 8. Progress
 
 - [x] 2026-12-15 Pinned the installed stack and copied the supplied runners.
-- [ ] M1
+- [x] 2026-12-15 Reconciled scene zones, handoffs, shot cadence and shared file paths.
+- [x] 2026-12-15 23:51 UTC M1. node scripts/build.mjs fixture saved the 640 × 360 preview. Reopened Fixture with 11 objects and inspected distinct snapped pigment cells, scale figure and wet amber reflection through glazing.
 - [ ] M2 and acceptance
 
 ## 9. Surprises and discoveries

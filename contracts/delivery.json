@@ -1,0 +1,15 @@
+{
+  "scene": "delivery/Koi House.blend",
+  "gallery": "delivery/stills",
+  "still": [
+    3840,
+    2160
+  ],
+  "film": "delivery/Night Shift.mp4",
+  "video": [
+    1920,
+    1080
+  ],
+  "master": "sound/mix.flac",
+  "rate": 48000
+}
