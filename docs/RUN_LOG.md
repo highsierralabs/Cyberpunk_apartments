@@ -9,7 +9,7 @@ Only the orchestrator writes this record. Read go-codex-go, [the design](../arch
 | Started | 2026-12-15 23:30:41 UTC |
 | Mode | Full at operator request. Parallel scene work and separate review. Evidence harness in observe mode. |
 | Main session model | gpt-6.3-astra per session cost reader |
-| Subagent models | No dispatch before approval. Use session defaults. |
+| Subagent models | Three session-default Codex workers dispatched after T00 for residences, café and street. Model IDs pending cost reader. |
 | Review count | One discovery, one confirmation if changed, one blocker-only repair and confirmation in reserve. Claude Code probe verified claude-opus-5-5 with ok and exit 0. |
 | Ceiling | None named |
 | Usage at start | 3% of 10,080 minutes used per Codex account tool, resets 2026-12-21 23:36:18 UTC. Session cost reader agreed. |
@@ -72,6 +72,8 @@ Only the orchestrator writes this record. Read go-codex-go, [the design](../arch
 
 | 23:53:36 | T00 Fixture reopened, bad timing assertion rejected. Task and gate passed. Production media checks deferred until integration. | 12 | 3% |
 
+| 23:56:32 | T04 Sound mix and muted-stem comparison passed. Scene work under way. | 15 | 3% |
+
 **Waits on the operator**
 
 Design 1 requested by 23:38:37, ratification observed at 23:49:20. Deduct 640 seconds from 23:38:40 after the last independent check to the first reading on return. Message timestamps unavailable.
@@ -113,12 +115,16 @@ say in. One line each, with where the reasoning is.
 |---|---|---|
 | 2026-12-15 | Copied the repo-local noreply identity from the authorized Git_Governance kit, keeping unrelated projects untouched. | Kickoff and adoption |
 
+| 2026-12-15 | Select rain, café and street excerpts from Commons and change acoustic perspective over the cut. | T04 and sound/sources.json |
+
 ## Incidents
 
 | Id | When | What happened | What it cost | How it stands |
 |---|---|---|---|---|
 
 None so far.
+
+| I-03 | 23:55:27 | Café source timestamps regressed during extraction. | One re-extraction. | Reset timestamps from decoded samples, passed under -xerror. |
 
 ## Resumptions
 
