@@ -1,0 +1,9 @@
+.scratch/
+.gcg/runs/
+.gcg/assessments/
+__pycache__/
+*.pyc
+*.blend[0-9]*
+*.blend@
+.DS_Store
+Thumbs.db
