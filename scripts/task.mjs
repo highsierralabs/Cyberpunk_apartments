@@ -49,5 +49,7 @@ if(source){
       if(!/^(https?:|#)/.test(m[1]))required([(f.startsWith('docs/')?'docs/':'')+decodeURIComponent(m[1].split('#')[0])]);
     }
   }
+} else if(id==='T08'){
+  execute(process.execPath,['motion/verify.mjs'],400000);
 } else throw Error(id);
 console.log('OK',id);

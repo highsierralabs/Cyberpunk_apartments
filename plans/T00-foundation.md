@@ -53,6 +53,8 @@ Rebuild in task scratch with fixed inputs. Preserve known-good results until rep
 
 - [x] 2026-12-16 Isolated copies with an edited layout and 96 MiB dummy PNG passed the old tests. The revised tests rejected each by name. Both partial commands exited before saving. The clean production T00, T05, T06 and release checks then passed. SHA-256 covers the six original files as LF bytes in fixed order. It cannot verify artistic interpretation of scene coordinates.
 
+- [x] 2026-12-16 Follow-up animation. Routed T08 to motion/verify.mjs in the task dispatcher. No existing case or baseline file changed. The original still film failed the new motion comparison at shot one, as intended.
+
 ## 9. Surprises and discoveries
 
 The Blender scratch probe needed script-relative absolute paths. See I-01.
