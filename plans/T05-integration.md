@@ -49,6 +49,10 @@ Rebuild in task scratch with fixed inputs. Preserve known-good results until rep
 - [x] 2026-12-16 M1. Ten 1280 px proofs in 28.8 s. A second pass recentered the shop and stair, protected the barista’s hair and cup, moved the balcony camera past the leaf cluster and raised the hero view to clear the YUZU lettering. Selected all ten. Full-size validation follows.
 - [x] 2026-12-16 M2. Blender rendered ten 4K frames in 202.25 s. FFmpeg produced a 90-second 2160-frame film and matching 48 kHz stereo track. Task receipt 002022929Z and release 002023377Z passed. Reviewed the stills together and at detail level, nine sets of dissolve samples, zoom and hold. Separate intact copy passed, then checked the faults below.
 
+- [x] 2026-12-16 Review batch. Reframe the start of the closing crop below the koi and guard scene writes. Recut and verify timing and sound.
+
+- [x] 2026-12-16 Recut with the original 4K source. The initial crop now shows the umbrella, counter, KOI COFFEE and bottom of the stair. Verified the transitions and crop visually, plus delivery receipt 004530210Z. The partial command was rejected by both entry points. Selected --preview 3 still wrote to scratch. Review did not change camera poses or the 3D set.
+
 ## 9. Surprises and discoveries
 
 The low left view saw the smaller ad through a rail. A longer, more frontal view separated the two. Use the 3D camera and true wet-surface reflections.

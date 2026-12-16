@@ -1,4 +1,4 @@
-"""Night Shift stills. Build with node scripts/build.mjs production [--preview] [shot numbers]."""
+"""Night Shift stills. Build with node scripts/build.mjs production [--preview [shot numbers]]."""
 import bpy
 from scene import residences, cafe, street
 
@@ -91,6 +91,8 @@ def roof_lighting(k):
         k.box('Deck marker',(x,-.166,11.49),(.59,.033,.039),cyan if i in [0,4] else patina,.007)
 
 def run(k,args):
+    if args and '--preview' not in args:
+        raise ValueError('Use --preview for selected views or omit arguments for a full build.')
     s=k.SC
     d=k.contract('delivery')
     shots=k.contract('shots')['shots']
@@ -140,7 +142,6 @@ def run(k,args):
     if not preview:
         bpy.ops.file.pack_all()
         bpy.ops.wm.save_as_mainfile(filepath=str(root/d['scene']),compress=True)
-    if '--save-only' in args: return
     selected={int(a) for a in args if a.isdigit()}
     for i,(shot,cam) in enumerate(zip(shots,cameras),1):
         if selected and i not in selected: continue

@@ -22,8 +22,10 @@ shots.forEach(({frames:len},i)=>{
   let chain=out+',loop=loop='+ (span-1)+':size=1:start=0';
   if(i===last){
     const q='(0.5+0.5*cos(PI*clip((in-'+half+')/'+(len-1)+',0,1)))';
-    const x='W*0.236*'+q,y='H*0.236*'+q;
-    const zoom="perspective=eval=frame:interpolation=cubic:x0='"+x+"':y0='"+y+"':x1='W-"+x+"':y1='"+y+"':x2='"+x+"':y2='H-"+y+"':x3='W-"+x+"':y3='H-"+y+"'";
+    // At the start, centre on the counter and stair foot, then ease to the full hero.
+    const x='W*0.198*'+q,y='H*0.406*'+q;
+    const right='W*0.274*'+q,bottom='H*0.066*'+q;
+    const zoom="perspective=eval=frame:interpolation=cubic:x0='"+x+"':y0='"+y+"':x1='W-"+right+"':y1='"+y+"':x2='"+x+"':y2='H-"+bottom+"':x3='W-"+right+"':y3='H-"+bottom+"'";
     chain='scale=iw:ih:out_color_matrix=bt709:out_range=tv,format=yuv444p,loop=loop='+(len+half-1)+':size=1:start=0,'+zoom+','+out+',tpad=stop_mode=clone:stop='+hold;
   }
   filters.push('['+i+':v]'+chain+',settb=1/'+fps+',setpts=N,fps='+fps+',setsar=1[s'+i+']');
