@@ -59,4 +59,4 @@ See the [breakdown by stage and agent](docs/BUILD.md#build-cost).
 
 ## License
 
-No licence has been chosen for this repository yet. The recordings have their own [credits and reuse terms](THIRD_PARTY.md).
+The original code, documentation, artwork and film are available under the [MIT License](LICENSE). Source recordings retain their [individual terms](THIRD_PARTY.md).

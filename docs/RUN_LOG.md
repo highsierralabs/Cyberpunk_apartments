@@ -203,3 +203,7 @@ Requirements with no obligation: R2, R3. Whether they were verified by hand is o
 **Unfinished or uncertain.** No outstanding agreed work. A listening pass would settle whether any mix adjustment is desirable. Gestures, rain and fish are still poses. The movie animates only dissolves and the final pullback.
 
 **Waiting on the operator.** Nothing required for private use. Project licensing, any public distribution and a possible workspace index entry are operator decisions.
+
+## Public release
+
+On 2026-12-16 the operator authorized public GitHub distribution under the MIT License. This supersedes the private release and licensing limits of the original build. Source recordings retain their existing terms. The films, scenes and existing release tags are unchanged.

@@ -92,6 +92,8 @@ Gate via `node scripts/gcg-evidence.mjs run gate` wraps `node scripts/gate.mjs`,
 
 ## 7. What is agreed
 
+**Publication amendment.** On 2026-12-16 the operator authorized public GitHub distribution under the MIT License. This supersedes the private release and licensing limits of the original build. Source recordings retain their existing terms.
+
 Approved by the operator on 2026-12-15 (tag `cyberpunk-apartments-design-1`). Only the operator can change these rows. Log other decisions in §9.
 
 | Id | Agreed | Where |

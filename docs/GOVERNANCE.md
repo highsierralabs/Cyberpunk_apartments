@@ -12,8 +12,8 @@ This repository follows [Git governance baseline 1.1](https://github.com/highsie
 | Tag scheme | Annotated, immutable `cyberpunk-apartments-design-<n>` and `cyberpunk-apartments-vX.Y.Z` |
 | Line endings | LF-normalized (`* text=auto eol=lf`) with explicit binary assets |
 | Gate command | `node scripts/gcg-evidence.mjs run gate` including ownership. Until T00 supplies the gate, use `node scripts/plans-check.mjs --unowned`. |
-| Who pushes, and when | Orchestrator alone, after approval at green milestones and release, to the verified private origin with --follow-tags. |
-| A push publishes | Treated as yes for safety scanning. Nothing is public. |
+| Who pushes, and when | Only on the owner's request, after checks pass, to https://github.com/highsierralabs/Cyberpunk_apartments |
+| A push publishes | Yes. Public safety scanning is enabled. |
 | Gate-then-amend | Off |
 | Parallel work | Shared tree with disjoint plan ownership. The orchestrator holds RUN. |
 

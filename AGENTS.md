@@ -39,7 +39,7 @@ Run your acceptance steps and per-task check. Demonstrate each new case can fail
 
 ## Git
 
-Run `git config core.hooksPath .githooks` in a fresh clone. Main branch, LF text, explicit paths, immutable pushed history, printable ASCII imperative subjects up to 72 characters starting with a plan ID such as `T01: ` or `RUN: `. No AI attribution. Only the orchestrator runs git writes, including staging, commits, annotated tags and gated private pushes. No force adds or blanket staging. Keep scratch, backups, raw runs and assessment working files ignored. See docs/GOVERNANCE.md.
+Run `git config core.hooksPath .githooks` in a fresh clone. Main branch, LF text, explicit paths, immutable pushed history, printable ASCII imperative subjects up to 72 characters starting with a plan ID such as `T01: ` or `RUN: `. No AI attribution. Only the orchestrator runs git writes, including staging, commits, annotated tags and owner-requested gated public pushes. No force adds or blanket staging. Keep scratch, backups, raw runs and assessment working files ignored. See docs/GOVERNANCE.md.
 
 ## Sources
 
