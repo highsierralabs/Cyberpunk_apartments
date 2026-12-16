@@ -1,8 +1,10 @@
-# Night Shift at Koi House
+# Night Rain at Koi House
 
-**[Download Night Shift.mp4](delivery/Night%20Shift.mp4) and open it in your video player.** 90 seconds · 1080p · 24 fps · stereo
+**[Watch the animated film · Night Rain.mp4](animated/Night%20Rain.mp4)** · **[Open the animated Blender scene](animated/Night%20Rain.blend)**
 
-At the corner of a rain-soaked block, a pink koi hangs over a coffee shop that never closes. Follow the umbrella past the window, watch Emi pour a flat white, then climb the teal stairs to the laundry lines and water tanks above the café.
+90 seconds · 1080p · 24 fps · stereo · 91 MB. On GitHub, choose **Download raw file** to save the film.
+
+Rain splashes into the gutter as Nao checks a phone under the umbrella. Inside Koi Coffee, Emi pours a flat white while two regulars share a pastry. Above the windows, a pink koi swims in place.
 
 [![The whole corner in the rain, with the pink koi above an amber café and a teal staircase to the right](docs/screenshots/hero.jpg)](delivery/stills/10-Hero.png)
 
@@ -14,31 +16,34 @@ At the corner of a rain-soaked block, a pink koi hangs over a coffee shop that n
 
 ## What to look for
 
-- **The same umbrella twice.** Watch it pass on the pavement, then find it again from the other side of the glass.
+- **The same umbrella twice.** Find Nao on the corner, then look through the café window from the other side.
 - **A night shift in miniature.** Look for the menu, a name badge, the stacked cups and the fern in the foam.
-- **Two projections.** The koi breaks into scales and scan lines. Across the stairs a little citrus bottle floats over its own emitter.
+- **Two projections.** A wave travels down the koi’s body to its tail. Across the stairs a citrus bottle spins above the YUZU sign.
 - **The homes above.** Numbered doors, utility meters, lanterns and planters lead up to the roof.
 - **Sound through glass.** The voices come forward inside. Back on the stairs, the rain and traffic take over.
-- **Ten full-size photographs.** Select any picture above for the 4K PNG. The other three views are [the window](delivery/stills/02-Window.png), [the landing](delivery/stills/07-Landing.png) and [the balcony](delivery/stills/08-Balcony.png).
-- **One editable set.** [Open Koi House.blend](delivery/Koi%20House.blend) to explore the lights, materials and ten camera positions.
+- **Ten full-size photographs.** Select a picture above for the original 4K PNG. The other three views are [the window](delivery/stills/02-Window.png), [the landing](delivery/stills/07-Landing.png) and [the balcony](delivery/stills/08-Balcony.png).
 
 ## The last shot
 
-![The film pulls back from the koi to show the wet intersection](docs/screenshots/pullback.gif)
+[![The camera pulls back from the café to reveal the koi, stairs and wet intersection](docs/screenshots/night-rain.gif)](animated/Night%20Rain.mp4)
 
-A silent excerpt of the final pullback. In the film the view rests on the full corner for another ten seconds.
+A silent excerpt from the animated film. After the pullback, the camera holds for ten seconds while the rain falls and the holograms keep moving.
 
 ## Good to know
 
-- The film plays offline in a player that supports H.264 and AAC. The rain and characters are posed in the photographs. The movement comes from the dissolves and final zoom.
-- Open the scene in Blender 5.2. The camera view starts in solid shading for editing. Press **F12** for the finished lighting and glow. The apartments have closed doors and façades.
-- Checked locally on Windows. Listening on speakers or headphones and playback on other devices remain unverified. See [known limits](docs/BUILD.md#known-limits).
+- The film plays offline in a player that supports H.264 and AAC.
+- Open the scene in Blender 5.2. Press **Space** to preview the animation or **F12** to render the current frame with lighting and glow. The film adds dissolves and stereo sound to the ten camera moves.
+- See the [animated edition guide](animated/README.md) for the shot list, animation controls and rebuild instructions.
+
+## Original stills edition
+
+The gallery above comes from [Night Shift.mp4](delivery/Night%20Shift.mp4), the original stills-based film. Its [Blender scene](delivery/Koi%20House.blend) is also available.
 
 ## Under the hood
 
-Blender Cycles renders the same model from ten cameras. FFmpeg combines those images and the [stereo field-recording mix](sound/mix.flac). See the [build and checks](docs/BUILD.md), [design](architecture.md) and [run log](docs/RUN_LOG.md).
+Both editions use Blender Cycles and the same [stereo field-recording mix](sound/mix.flac). The [build and checks](docs/BUILD.md), [design](architecture.md) and [run log](docs/RUN_LOG.md) document the original release.
 
-## Build cost
+## Original release build cost
 
 Built 15–16 December 2026 with go-codex-go. Figures through 00:49:41 UTC, before final verification and tagging.
 

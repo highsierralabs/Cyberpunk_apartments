@@ -48,6 +48,8 @@ Rebuild in task scratch with fixed inputs. Preserve known-good results until rep
 - [x] 2026-12-16 M1. Inspected all seven generated JPEGs and GIF frames 0, 40 and 84. First GIF at 608 px exceeded 10 MB. Final version is 480 × 270, 85 frames, 8.5 seconds, 7,191,938 bytes. No in-scene controls to show.
 - [x] 2026-12-16 M2. Matched the three credits and start times to sound/sources.json. Link check first failed on the directory, then passed with direct file targets, receipt 004922479Z. Cost cutoff 00:49:41 UTC.
 
+- [x] 2026-12-16 Follow-up request. Lead with the animated film and scene, keep the original edition below and show the new pullback. Checked frames 0, 40 and 84 of the 480 × 270, 8.5-second excerpt.
+
 ## 9. Surprises and discoveries
 
 On this checkout the link test treats a directory as zero bytes. The first T07 run rejected a gallery folder link. Linked all ten photos directly and made the build page link to the inventory file.
