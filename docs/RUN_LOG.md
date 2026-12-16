@@ -70,6 +70,8 @@ Only the orchestrator writes this record. Read go-codex-go, [the design](../arch
 | 23:53:36 | T00 Fixture reopened, bad timing assertion rejected. Task and gate passed. Production media checks deferred until integration. | 12 | 3% |
 | 23:56:32 | T04 Sound mix and muted-stem comparison passed. Scene work under way. | 15 | 3% |
 | 23:59:30 | T00 Full-length scratch timeline and compositor probes passed. | 18 | 4% |
+| 12-16 00:09:43 | T03 / T01 Independent module builds passed at 00:09:28 and 00:09:32. Checked stair, landing and rooftop, storefront fit, both holograms and reflections in combined preview. | 28 | 4% |
+| 12-16 00:14:14 | T02 Café and occupants isolated check passed, 622 objects. Compared revised wide view and bar, table and reverse-angle studies. | 33 | 5% |
 
 **Waits on the operator**
 
@@ -119,6 +121,7 @@ say in. One line each, with where the reasoning is.
 | I-01 | 23:33:00 | Blender resolved the unsaved swatch path at the drive root. | One scratch PNG, one extra render. | Verified creation times and size, returned the PNG to project scratch, removed the empty directory, and re-rendered with an absolute path from the script. |
 | I-02 | By 23:33:58 | Original street recording download returned HTTP 429. | One extra request. | Same Commons original with download=1 returned 200 and decoded. |
 | I-03 | 23:55:27 | Café source timestamps regressed during extraction. | One re-extraction. | Reset timestamps from decoded samples, passed under -xerror. |
+| I-04 | Reported by 00:08:47 Dec 16 | A singleton PowerShell array omitted a scratch camera angle in T02. | One test view repeated. | Corrected the array in scratch and preserved the log. No production or receipt impact. |
 
 ## Resumptions
 

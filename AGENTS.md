@@ -8,7 +8,7 @@ Run from the project root in PowerShell. Use only this project, the explicitly a
 
 [O] `npm install --ignore-scripts --offline --no-audit --no-fund` installs the empty dependency set. `node scripts/plans-check.mjs --unowned` checks plan structure, ownership and dependencies. `git status -sb` shows the working set.
 
-### Build commands [O for fixture, T00 and gate, I for downstream modes until exercised]
+### Build commands [O for fixture, preview, isolated checks and gate, I for production until exercised]
 
 - `node scripts/build.mjs fixture` for a standalone smoke render and `node scripts/build.mjs preview T01` for one module when available.
 - `node scripts/build.mjs production` to build completed modules into the scene and film at integration.
@@ -24,6 +24,8 @@ Full mode. The orchestrator manages independent workers, decisions, deadlines an
 - [O] Blender 5.2.2 LTS, embedded Python 3.13.13. Launch `& "$env:ProgramFiles\Blender Foundation\Blender 5.2\blender.exe" -b --factory-startup --python-exit-code 1 -P <script>`. Local OptiX test used the RTX 4070 SUPER. Do not rewrite preferences. An unsaved blend resolved a relative output at the drive root. Resolve paths from the script before rendering. Blender reported use_nodes deprecations. Inspect RNA and identify nodes by type.
 - [O] FFmpeg and ffprobe 9.0.2 on PATH. A scratch test decoded the three recordings and encoded H.264/AAC stereo. Explicitly map audio streams as the traffic Ogg also lists an unknown stream.
 - [O] Node 24.14.1, npm 11.11.0 and gcg-evidence 0.4.0. Use built-ins and the lockfiles. [I] Give reports distinct case IDs, subject paths and actual outcomes. Fixed measurement margins belong in method descriptions. Report skipped cases, missing resources and retries explicitly.
+
+[O] A half-metre stair route cleared 282 sampled locations in the isolated model. The standard preview clips the roof and the tight fish view crops bubbles. Use the production set for framing. Blender 5.2 exposes glare settings through node inputs. Link the mist pass before building a compositing group.
 
 ## Plan files
 
