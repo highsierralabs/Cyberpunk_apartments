@@ -5,7 +5,7 @@ This repository follows [Git governance baseline 1.1](https://github.com/highsie
 | Setting | Value |
 |---|---|
 | Branch cycle | Direct commits on `main` |
-| Who commits, and when | The operator's standing request authorizes only the orchestrator to commit each finished unit through cyberpunk-apartments-v1.0.0. After release, commit only on request. |
+| Who commits, and when | Commit only on the operator’s explicit request. The standing authorization ends with cyberpunk-apartments-v1.0.0. |
 | Commit unit | One finished milestone or task |
 | Id scheme | The commit-msg hook requires a plan prefix like `T05: ` or `T05 M2: `, or `RUN: ` for files listed under RUN in plans/README.md. |
 | Attribution | Off |

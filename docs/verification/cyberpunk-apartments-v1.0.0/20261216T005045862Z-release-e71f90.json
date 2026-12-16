@@ -1,0 +1,126 @@
+{
+  "schema": "gcg-receipt/1",
+  "runner": "gcg-evidence 0.4.0",
+  "id": "20261216T005045862Z-release-e71f90",
+  "kind": "check",
+  "check": "release",
+  "adapter": "result",
+  "definition_digest": "a295ff1434aa9b4b4eb076ae38bed446a7b6158e5c73682393a2612af25457cc",
+  "policy_digest": "026841d490eac063fbd6517a1b5eae1bd417d4d2e8575e623854b7732d7824cc",
+  "contract_digest": "1c6040cc5e872cb4e820a7a3c121f3aba1ba78940138d6cb28a8f15445e33d98",
+  "command": [
+    "node",
+    "scripts/release.mjs"
+  ],
+  "cwd": ".",
+  "termination": {
+    "exit": 0,
+    "signal": null,
+    "timed_out": false,
+    "spawn_error": null
+  },
+  "cases": [
+    {
+      "id": "inventory",
+      "outcome": "pass",
+      "subject": "artifact",
+      "qualifications": [],
+      "attempts": []
+    },
+    {
+      "id": "scene",
+      "outcome": "pass",
+      "subject": "artifact",
+      "qualifications": [],
+      "attempts": []
+    },
+    {
+      "id": "gallery",
+      "outcome": "pass",
+      "subject": "artifact",
+      "qualifications": [],
+      "attempts": []
+    },
+    {
+      "id": "edit",
+      "outcome": "pass",
+      "subject": "artifact",
+      "qualifications": [],
+      "attempts": []
+    },
+    {
+      "id": "sound",
+      "outcome": "pass",
+      "subject": "artifact",
+      "qualifications": [],
+      "attempts": []
+    }
+  ],
+  "started": "2026-12-16T00:50:45.862Z",
+  "finished": "2026-12-16T00:50:57.703Z",
+  "duration_ms": 11841,
+  "subject": "artifact",
+  "artifact": {
+    "path": "delivery/index.json",
+    "before": {
+      "sha256": "d2d5bcdcd8b75c835cd827efffb12bbfffb75f9b1e897dd6e69a89bf9758e94c",
+      "bytes": 1227
+    },
+    "after": {
+      "sha256": "d2d5bcdcd8b75c835cd827efffb12bbfffb75f9b1e897dd6e69a89bf9758e94c",
+      "bytes": 1227
+    }
+  },
+  "inputs": {
+    "media": {
+      "before": {
+        "digest": "9d8ba13ed994f0e35d00c9ca06cb56933310cf612f74d581a14c39db4364aafc",
+        "files": 21
+      },
+      "after": {
+        "digest": "9d8ba13ed994f0e35d00c9ca06cb56933310cf612f74d581a14c39db4364aafc",
+        "files": 21
+      }
+    }
+  },
+  "inputs_stable": true,
+  "environment": {
+    "requested": {},
+    "observed": {
+      "platform": "win32"
+    },
+    "runner": {
+      "platform": "win32",
+      "arch": "x64",
+      "node": "v24.14.1"
+    }
+  },
+  "git": {
+    "commit": "d1a981fcda0476f4c55766fad205281b5a977fef",
+    "dirty": true
+  },
+  "outcome": "pass",
+  "reasons": [
+    "all 5 required cases passed"
+  ],
+  "qualifications": [],
+  "output": {
+    "stdout.log": {
+      "sha256": "0e3fba30d65e0d57ce44806fb6dcb7ef8d1a4dbda7831045981ef62bf3752cda",
+      "bytes": 318
+    },
+    "stderr.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "result.json": {
+      "sha256": "abf851a032fc9d8fe02e3e314913f1fcb68a763d15640d54919dd2732b9aa015",
+      "bytes": 340
+    },
+    "inputs.json": {
+      "sha256": "14d1efaa0aa2e5b30c70f16168be152c0fe0c29cab93f56ead88cbf9e4d88e6a",
+      "bytes": 4292
+    }
+  },
+  "scrubbed": 0
+}

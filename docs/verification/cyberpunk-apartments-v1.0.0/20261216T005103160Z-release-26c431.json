@@ -1,0 +1,264 @@
+{
+  "schema": "gcg-assessment/2",
+  "id": "20261216T005103160Z-release-26c431",
+  "assessed": "2026-12-16T00:51:03.472Z",
+  "boundary": "release",
+  "mode": "observe",
+  "enforced": false,
+  "decision": "ready",
+  "eligible": true,
+  "blockers": [],
+  "obligations": [
+    {
+      "id": "gate-green",
+      "requirement": null,
+      "evidence": "check",
+      "outcome": "pass",
+      "receipt_outcome": "pass",
+      "missing_cases": [],
+      "attempt": null,
+      "applicability": "current",
+      "integrity": "ok",
+      "reasons": [
+        "the process exited 0; that is all a \"process\" check establishes"
+      ],
+      "receipt": "20261216T005033805Z-gate-d68b9d",
+      "qualifications": [],
+      "earlier": [
+        {
+          "id": "20261215T235402890Z-gate-e3fe66",
+          "outcome": "pass"
+        },
+        {
+          "id": "20261216T001415734Z-gate-6a801a",
+          "outcome": "pass"
+        },
+        {
+          "id": "20261216T002200419Z-gate-b010ab",
+          "outcome": "pass"
+        },
+        {
+          "id": "20261216T003924503Z-gate-740d4e",
+          "outcome": "pass"
+        },
+        {
+          "id": "20261216T004559087Z-gate-fabca4",
+          "outcome": "pass"
+        }
+      ],
+      "required": true
+    },
+    {
+      "id": "inventory",
+      "requirement": null,
+      "evidence": "check",
+      "outcome": "pass",
+      "receipt_outcome": "pass",
+      "missing_cases": [],
+      "attempt": null,
+      "applicability": "current",
+      "integrity": "ok",
+      "reasons": [
+        "all 5 required cases passed"
+      ],
+      "receipt": "20261216T005045862Z-release-e71f90",
+      "qualifications": [],
+      "earlier": [
+        {
+          "id": "20261216T002023377Z-release-c867a3",
+          "outcome": "pass"
+        },
+        {
+          "id": "20261216T003845513Z-release-8634d5",
+          "outcome": "pass"
+        },
+        {
+          "id": "20261216T004530210Z-release-ae6f31",
+          "outcome": "pass"
+        }
+      ],
+      "required": true
+    },
+    {
+      "id": "scene",
+      "requirement": "R1",
+      "evidence": "check",
+      "outcome": "pass",
+      "receipt_outcome": "pass",
+      "missing_cases": [],
+      "attempt": null,
+      "applicability": "current",
+      "integrity": "ok",
+      "reasons": [
+        "all 5 required cases passed"
+      ],
+      "receipt": "20261216T005045862Z-release-e71f90",
+      "qualifications": [],
+      "earlier": [
+        {
+          "id": "20261216T002023377Z-release-c867a3",
+          "outcome": "pass"
+        },
+        {
+          "id": "20261216T003845513Z-release-8634d5",
+          "outcome": "pass"
+        },
+        {
+          "id": "20261216T004530210Z-release-ae6f31",
+          "outcome": "pass"
+        }
+      ],
+      "required": true
+    },
+    {
+      "id": "gallery",
+      "requirement": "R4",
+      "evidence": "check",
+      "outcome": "pass",
+      "receipt_outcome": "pass",
+      "missing_cases": [],
+      "attempt": null,
+      "applicability": "current",
+      "integrity": "ok",
+      "reasons": [
+        "all 5 required cases passed"
+      ],
+      "receipt": "20261216T005045862Z-release-e71f90",
+      "qualifications": [],
+      "earlier": [
+        {
+          "id": "20261216T002023377Z-release-c867a3",
+          "outcome": "pass"
+        },
+        {
+          "id": "20261216T003845513Z-release-8634d5",
+          "outcome": "pass"
+        },
+        {
+          "id": "20261216T004530210Z-release-ae6f31",
+          "outcome": "pass"
+        }
+      ],
+      "required": true
+    },
+    {
+      "id": "edit",
+      "requirement": "R5",
+      "evidence": "check",
+      "outcome": "pass",
+      "receipt_outcome": "pass",
+      "missing_cases": [],
+      "attempt": null,
+      "applicability": "current",
+      "integrity": "ok",
+      "reasons": [
+        "all 5 required cases passed"
+      ],
+      "receipt": "20261216T005045862Z-release-e71f90",
+      "qualifications": [],
+      "earlier": [
+        {
+          "id": "20261216T002023377Z-release-c867a3",
+          "outcome": "pass"
+        },
+        {
+          "id": "20261216T003845513Z-release-8634d5",
+          "outcome": "pass"
+        },
+        {
+          "id": "20261216T004530210Z-release-ae6f31",
+          "outcome": "pass"
+        }
+      ],
+      "required": true
+    },
+    {
+      "id": "sound",
+      "requirement": "R6",
+      "evidence": "check",
+      "outcome": "pass",
+      "receipt_outcome": "pass",
+      "missing_cases": [],
+      "attempt": null,
+      "applicability": "current",
+      "integrity": "ok",
+      "reasons": [
+        "all 5 required cases passed"
+      ],
+      "receipt": "20261216T005045862Z-release-e71f90",
+      "qualifications": [],
+      "earlier": [
+        {
+          "id": "20261216T002023377Z-release-c867a3",
+          "outcome": "pass"
+        },
+        {
+          "id": "20261216T003845513Z-release-8634d5",
+          "outcome": "pass"
+        },
+        {
+          "id": "20261216T004530210Z-release-ae6f31",
+          "outcome": "pass"
+        }
+      ],
+      "required": true
+    }
+  ],
+  "receipts": [
+    "20261216T005033805Z-gate-d68b9d",
+    "20261216T005045862Z-release-e71f90"
+  ],
+  "exceptions": [],
+  "coverage": {
+    "covered": [
+      "R1",
+      "R4",
+      "R5",
+      "R6"
+    ],
+    "manual": [
+      "R2",
+      "R3"
+    ],
+    "unknown": []
+  },
+  "open_items": [],
+  "plans": [
+    {
+      "id": "T00-foundation",
+      "status": "done"
+    },
+    {
+      "id": "T01-residences",
+      "status": "done"
+    },
+    {
+      "id": "T02-cafe",
+      "status": "done"
+    },
+    {
+      "id": "T03-street",
+      "status": "done"
+    },
+    {
+      "id": "T04-sound",
+      "status": "done"
+    },
+    {
+      "id": "T05-integration",
+      "status": "done"
+    },
+    {
+      "id": "T06-polish",
+      "status": "done"
+    },
+    {
+      "id": "T07-release",
+      "status": "done"
+    }
+  ],
+  "incomplete_runs": [],
+  "pending_observations": [],
+  "invalid_receipts": [],
+  "untied_runs": []
+}

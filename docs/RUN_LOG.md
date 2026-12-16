@@ -14,7 +14,7 @@ Only the orchestrator writes this record. Read go-codex-go, [the design](../arch
 | Ceiling | None named |
 | Usage at start | 3% of 10,080 minutes used per Codex account tool, resets 2026-12-21 23:36:18 UTC. Session cost reader agreed. |
 | Meter | Account-wide weekly percentage. Claude allowance separate. No dollar meter. |
-| Delivery | [Private GitHub](https://github.com/highsierralabs/Cyberpunk_apartments), verified PRIVATE. No push until approved. |
+| Delivery | [Private GitHub](https://github.com/highsierralabs/Cyberpunk_apartments), verified PRIVATE. Milestone pushes began after approval. |
 
 **Brief, verbatim**
 
@@ -79,6 +79,7 @@ Only the orchestrator writes this record. Read go-codex-go, [the design](../arch
 | 12-16 00:44:13 | Review Round 1 returned at 00:43:09. No ordinary-use blocker. Verified scope and triaged seven points. Reopen T00 and T05 for one batch. | 63 | 6% |
 | 12-16 00:46:42 | Review Sent focused confirmation on 7927e43 after gate and release checks. Included only the batch, relevant code and previews. | 65 | 6% |
 | 12-16 00:48:13 | T07 Confirmation complete. No blocker, reserve unused. Product frozen at 7927e43. Begin release materials. | 67 | 6% |
+| 12-16 00:51:52 | RUN Candidate d1a981f passed the complete gate and all delivery cases. Archived the single ready assessment and both referenced receipts. Private milestone c7ce6b6 pushed. | 71 | 6% |
 
 **Waits on the operator**
 
@@ -145,6 +146,7 @@ say in. One line each, with where the reasoning is.
 | I-03 | 23:55:27 | Café source timestamps regressed during extraction. | One re-extraction. | Reset timestamps from decoded samples, passed under -xerror. |
 | I-04 | Reported by 00:08:47 Dec 16 | A singleton PowerShell array omitted a scratch camera angle in T02. | One test view repeated. | Corrected the array in scratch and preserved the log. No production or receipt impact. |
 | I-05 | 00:31:58 Dec 16 | An informal crop read 04 while Blender was saving it. | Repeated one crop. | Waited for the Saved line, then decoded and inspected the complete frame. |
+| I-06 | 00:49:09 Dec 16 | T07 rejected an existing directory link because its size reads zero on Windows. | One check repeated. | Replaced folder links with direct links to every photo and the file inventory. |
 
 ## Resumptions
 
@@ -153,27 +155,51 @@ say in. One line each, with where the reasoning is.
 
 ## Closeout
 
-| | |
+| Item | Outcome |
 |---|---|
-| How the run ended | complete; complete with limits the operator approved (their DC ids); or stopped (blocked, or at the ceiling), with each commitment not met and the last commit that passed the gate, or "no commit has passed the gate" |
-| Closeout written | YYYY-MM-DD HH:MM, from the clock as this row is written. The release comes after this commit, so no finish time is written here: the tag and the push carry their own, and the closing report gives the finish as read then |
-| Active time | minutes used against the ceiling, and the idle waits on the operator taken out |
-| Review | rounds used of the count; findings counted once: there from the start, regressions of a repair, repairs that were incomplete, faults in checks |
-| Release tag | `cyberpunk-apartments-v1.0.0`, or none for a run that stopped |
-| Gate | the command and its result over the release candidate: the commit this closeout follows, with the product and the release file in place. It runs again over the closeout commit before the tag, and the closing report gives that result. For a run that stopped: the last gate result and its commit, or "no gate has passed"; there is no candidate, no further run and no tag |
-| Release checks | each check the design lists outside the gate, by its command, and its result over the release candidate; run again before the tag like the gate |
-| Evidence assessment | with the evidence harness only: the assessment's id and decision. Observe mode: it authorized nothing |
-| Usage at finish | the figure, where it was read and what it covers; a partial figure is called partial |
-| Build cost | the headline figures (elapsed and active time, API responses, output tokens, the metered cost or "not metered") and when they were taken; the tables are in `docs/BUILD.md`, "Build cost". A run that stopped before the release task gives the whole of it here |
-| Tools installed on the machine | |
+| Run | Complete. All eight plans done and no open blocker. No design changes. |
+| Closeout written | 2026-12-16 00:51:50 UTC. Final checks, tag and private push follow this record. |
+| Active time | About 70 minutes through closeout, with 640 idle seconds excluded and no ceiling. |
+| Review | Two of two rounds, verified claude-opus-5-5. Seven first-round points, four acted on and confirmed. No incomplete repair or regression reported. Reserve unused. |
+| Release tag | `cyberpunk-apartments-v1.0.0` |
+| Gate | Candidate `d1a981f` passed `node scripts/gcg-evidence.mjs run gate` in 11.6 s, including eight tasks and ownership. |
+| Release checks | Candidate passed `node scripts/gcg-evidence.mjs run release`, all five cases. Rerun both commands over the closing commit before tagging. |
+| Assessment | [20261216T005103160Z-release-26c431](verification/cyberpunk-apartments-v1.0.0/20261216T005103160Z-release-26c431.json) reported ready in observe mode. It authorized nothing. |
+| Usage | Codex account tool 6% at closeout, up from 3% on the same weekly window. Other work may contribute. Claude allowance is separate. |
+| Cost | At 00:49:41 UTC, 79 minutes elapsed and 68 minutes 20 seconds active. Main plus four workers, 444 Codex responses and 177,237 output tokens. Money was not metered. Excludes subsequent closeout. See [build cost](BUILD.md#build-cost). |
+| Installations | None. npm used an empty offline dependency set. No persistent service or settings changes. No matching render, encode or review processes remained at inspection. |
 
-**Design drift** (`git diff cyberpunk-apartments-design-1 -- architecture.md`): the approved changes by
-their DC id, and the starting values that moved.
+**Design drift.** `git diff cyberpunk-apartments-design-1 -- architecture.md` was empty. No DC. All ten views survived selection. T05 moved the working hero further back and higher than the layout reference to include the roof, wet road and side streets. The final crop begins lower than centre. The puddles reflect neon, with no clearly resolved umbrella reflection. No change to the approved duration, deliverables or frozen files.
 
-**Verified, and how.**
+**Verified, and how.** The following observe-mode assessment covers only the listed obligations. Its two referenced receipts are preserved beside it.
 
-**Not verified, and why.**
+### Release evidence
 
-**Unfinished or uncertain.** Each with what would settle it.
+Observe mode: this assessment blocks nothing and authorizes nothing.
+Decision: ready (eligible: true)
 
-**Waiting on the operator.**
+| Obligation | Requirement | Needed | Outcome | Evidence | Receipt | Notes |
+|---|---|---|---|---|---|---|
+| gate-green | - | yes | pass | current | 20261216T005033805Z-gate-d68b9d | the process exited 0; that is all a "process" check establishes; earlier: pass (20261215T235402890Z-gate-e3fe66), pass (20261216T001415734Z-gate-6a801a), pass (20261216T002200419Z-gate-b010ab), pass (20261216T003924503Z-gate-740d4e), pass (20261216T004559087Z-gate-fabca4) |
+| inventory | - | yes | pass | current | 20261216T005045862Z-release-e71f90 | N1; H1 |
+| scene | R1 | yes | pass | current | 20261216T005045862Z-release-e71f90 | N1; H1 |
+| gallery | R4 | yes | pass | current | 20261216T005045862Z-release-e71f90 | N1; H1 |
+| edit | R5 | yes | pass | current | 20261216T005045862Z-release-e71f90 | N1; H1 |
+| sound | R6 | yes | pass | current | 20261216T005045862Z-release-e71f90 | N1; H1 |
+
+Notes that rows of one receipt share, each printed once (Q a qualification, N a reason, H earlier receipts of the same check or obligation):
+
+Receipt 20261216T005045862Z-release-e71f90:
+- N1 (all 5 rows of this receipt): all 5 required cases passed
+- H1, earlier (all 5 rows of this receipt): pass (20261216T002023377Z-release-c867a3), pass (20261216T003845513Z-release-8634d5), pass (20261216T004530210Z-release-ae6f31)
+
+Requirements with an obligation: R1, R4, R5, R6.
+Requirements with no obligation: R2, R3. Whether they were verified by hand is outside this assessment: see the design and the closeout.
+
+**Manual evidence.** R2 and R3 were reviewed in renders and decoded frames. Viewed the entire gallery together and examined individual details at native size. Glass reveals two patrons, a pour behind the counter and the passer-by from both sides. Checked the koi silhouette, fin lines and bubbles, glowing YUZU bottle, wet highlights, hillside facets, pixel wear, step lights and all three closed doors. T06 records before and after observations. Reopened the final 2,533-object scene, all ten cameras and empty external resource list. The independent tester rendered the first-cut cameras. Checked nine dissolve sequences, the changing crop and static ending again after the recut. Checked source pages and recording metadata, the indoor gain comparison and stereo decode. The final movie is 2,160 frames and 90 seconds. The sample checks alone cannot identify its ambience or assess the pictures.
+
+**Not verified, and why.** No listening path here. Intelligibility, distant sounds and personal balance preferences remain for headphone or speaker playback. Only the local Windows Blender and FFmpeg tools were exercised. Other displays and players need device playback. The review service used selected files and previews only.
+
+**Unfinished or uncertain.** No outstanding agreed work. A listening pass would settle whether any mix adjustment is desirable. Gestures, rain and fish are still poses. The movie animates only dissolves and the final pullback.
+
+**Waiting on the operator.** Nothing required for private use. Project licensing, any public distribution and a possible workspace index entry are operator decisions.
