@@ -1,3 +1,4 @@
+import {createHash} from 'node:crypto';
 import {execute,blender} from './build.mjs';
 import {readFileSync,existsSync,statSync} from 'node:fs';
 import {execFileSync} from 'node:child_process';
@@ -16,7 +17,12 @@ if(source){
   if(id==='T00'){
     assert(shots.length>=7&&shots.length<=10 && shots.every(s=>s.frames===192) && fps===24 && hold===240);
     assert(shots.at(-1).hero && new Set(shots.map(s=>s.id)).size===shots.length);
-    required(['contracts/layout.json','kit/driver.py','contracts/delivery.json']);
+    // Frozen at T00 (4d9bb80). An approved contract revision needs a new pin.
+    const frozen=createHash('sha256');
+    for(const f of ['contracts/README.md','contracts/delivery.json','contracts/layout.json',
+                    'contracts/shots.json','kit/__init__.py','kit/driver.py']) frozen.update(readFileSync(f));
+    assert.equal(frozen.digest('hex'),'97043e3e17448fc4c5c513a3991b3a2786078402e9e9717537d95c5b9a82c2ae',
+      'frozen interfaces changed');
   }
   const snippet="import sys,pathlib,importlib; sys.dont_write_bytecode=True; sys.path.insert(0,str(pathlib.Path.cwd())); import kit as k; scene=k.setup(); ";
   const action=id==='T00'?"k.box('Sample',(0,0,0),(1,1,1),k.mat('Swatch','cc3300',pixel=.1)); assert len(scene.objects)==3":
@@ -34,7 +40,8 @@ if(source){
   }
 } else if(['T05','T06'].includes(id)){
   required([media.scene,media.film,'production/shoot.py','production/edit.mjs',...shots.map(s=>media.gallery+'/'+s.id+'.png')]);
-  for(const f of [media.scene,media.film])assert(statSync(f).size<100*1024*1024,'oversize '+f);
+  for(const f of [media.scene,media.film,...shots.map(s=>media.gallery+'/'+s.id+'.png')])
+    assert(statSync(f).size<95*1024*1024,'oversize '+f);
 } else if(id==='T07'){
   required(['README.md','docs/BUILD.md','THIRD_PARTY.md']);
   for(const f of ['README.md','docs/BUILD.md']){
