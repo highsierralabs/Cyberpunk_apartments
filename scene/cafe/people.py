@@ -143,16 +143,24 @@ def arm(s, shoulder, elbow, wrist, coat, skin, short=False):
 def hand(s, wrist, knuckle, fingers, thumb, skin, spread=(.012,0,0)):
     """Tapered palm, folded fingers and thumb. Spread runs across the knuckles."""
     a,b,c=map(Vector,(wrist,knuckle,fingers))
-    w=Vector(spread)
-    s.tube(a,b,.031,skin,.037)
-    s.oval(b,(.035,.031,.027),skin,n=9,bands=5)
+    w=Vector(spread).normalized()*.015
+    # Flatten the palm across the grip and leave space between distal joints.
+    s.tube(a,a.lerp(b,.63),.028,skin,.025,n=10)
     for j in range(4):
-        p=b+w*(j-1.5)
-        q=c+w*(j-1.5)+(b-c)*(.064*abs(1.33-j))
-        s.tube(p,q,.009,skin,.007,n=7)
-        s.oval(q,(.0073,.0073,.0073),skin,n=7,bands=4)
-    s.tube(a.lerp(b,.55),thumb,.016,skin,.01)
-    s.oval(thumb,(.01,.01,.01),skin,n=7,bands=4)
+        offset=w*(j-1.5)
+        p=b+offset
+        q=c+offset*1.04+(b-c)*(.083*abs(1.33-j))
+        hinge=p.lerp(q,.51)+((b-a).normalized()-(c-b).normalized())*.008
+        s.tube(a.lerp(b,.34)+offset*.63,p,.015,skin,.0104,n=8)
+        s.oval(p,(.0105,)*3,skin,n=8,bands=5)
+        s.tube(p,hinge,.0088,skin,.0073,n=7)
+        s.tube(hinge,q,.0075,skin,.0058,n=7)
+        s.oval(q,(.0059,)*3,skin,n=7,bands=4)
+    mid=a.lerp(Vector(thumb),.68)+(a-b)*.05
+    s.tube(a.lerp(b,.29),mid,.016,skin,.012)
+    s.oval(mid,(.012,)*3,skin,n=8,bands=5)
+    s.tube(mid,thumb,.012,skin,.0092)
+    s.oval(thumb,(.0094,)*3,skin,n=7,bands=4)
 
 
 
@@ -206,10 +214,11 @@ def server(s):
     T((-.17,-.302,1.314),(-.154,-.331,1.316),.042,'teal')
     O((-.17,-.315,1.355),(.021,.028,.009),'gold',n=10)
     # Right hand tips a brushed pitcher towards the center of the cup.
-    wrist=(.257,-.331,1.461)
+    wrist=(.269,-.34,1.481)
     arm(s,(.191,-.075,1.537),(.303,-.135,1.284),wrist,'linen','peach',True)
-    hand(s,wrist,(.239,-.399,1.487),(.206,-.423,1.481),(.201,-.373,1.521),
-         'peach',(0,0,.013))
+    # The line of knuckles follows the sloping jug handle, just in front of it.
+    hand(s,wrist,(.237,-.424,1.53),(.199,-.421,1.508),(.193,-.382,1.537),
+         'peach',(-.009,0,.011))
     old=s.matrix
     s.matrix=old @ Matrix.Translation((.128,-.402,1.441)) @ Matrix.Rotation(-.614,4,'Y')
     s.rings([(-.083,.069,.069),(-.07,.075,.075),(.026,.069,.069),

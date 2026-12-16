@@ -49,6 +49,45 @@ def district(k):
     tracks(k)
     skyline(k)
     cross_town(k)
+    wayfinding(k)
+
+
+def wayfinding(k):
+    """Low-output enamel blades along the two cuts. Keep the bright centre clear."""
+    k.group('47 • Ward / quay signs')
+    frame=k.mat('Quay / forged','162431',.39,.36,emit=.09,pixel=.07)
+    rim=k.mat('Quay / metal','36607a',.35,.42,emit=.18,pixel=.06)
+    blue=k.mat('Quay / frost','44cdff',emit=1.12)
+    iris=k.mat('Quay / iris','ae83ff',emit=1.0)
+    persimmon=k.mat('Quay / rust','ff6664',emit=.83)
+    for side,x,y,z,ink,letters in [(-1,-14.99,-1.92,6.94,blue,'PORT'),(1,15.36,-2.46,8.92,iris,'INN')]:
+        for dz in (-1.49,1.49):
+            k.box('Cabinet stays',(x+side*.87,y+.16,z+dz),(1.7,.28,.16),rim,.018)
+            k.rod('Angle brace',(x,y+.17,z+dz),(x+side*1.49,y+.17,z+dz+.69),.041,rim)
+        k.box('Blade / cabinet',(x,y,z),(1.19,.37,4.48),frame,.095)
+        for d in (-1,1):
+            k.box('Blade / seam',(x+.539*d,y-.19,z),(.042,.055,4.19),rim)
+            k.box('Blade / strip',(x+.531*d,y-.227,z+.23),(.022,.035,3.55),ink)
+            k.box('Blade / tab',(x+.54*d,y-.218,z-1.87),(.046,.046,.32),persimmon)
+        for j,c in enumerate(letters):
+            k.label('Quay / '+c,c,(x,y-.198,z+.68-.77*j),.79,ink)
+        for j in range(3):
+            k.box('Blade / grille',(x,y-.202,z-1.79-j*.093),(.71,.041,.043),rim if j!=1 else ink)
+        for j in (0,1):
+            k.line('Port / orbit',[(x+(.33-.117*j)*cos(t*pi/16),y-.229,z+1.56+(.33-.117*j)*sin(t*pi/16)) for t in range(32)],.024,ink if not j else persimmon,True)
+        if side==1:
+            for j in range(3):
+                k.line('Quay / downward',[(x-.26,y-.221,z-1.06-.17*j),(x,y-.221,z-1.18-.17*j),(x+.26,y-.221,z-1.06-.17*j)],.018,persimmon)
+        k.light('Escarpment / pool',(side*14.3,-2.19,4.49),'57cce9' if side<0 else '888cff',170,2.61,(side*14.86,.4,.2))
+        k.light('Escarpment / spill',(x,y-.88,z),'47bdff' if side<0 else 'a184ff',138,3.6,(x+side*2,y+.59,z))
+        for j in range(5):
+            k.box('Walk / seam light',(side*13.61,-.61+j*1.69,.27+j*.133),(.043,.52,.046),blue if j%3 else persimmon)
+        # Distant pier numbers and service strips high above the tram.
+        a=side*12.5
+        b=19.8 if side<0 else 16.8
+        k.label('Ward / stencil','08' if side<0 else '14',(a,b,11.73),1.84,rim)
+        for j in range(2):
+            k.box('Ward / marker',(a,b,10.83-j*.21),(1.92,.063,.055),rim if j else ink)
 
 
 def tracks(k):
@@ -277,6 +316,27 @@ def cross_town(k):
             iron.append(((a,-44.3,7.6),(1.17,.66,2.94)))
             (sodium if (i+j)%6==0 else panels).append(((a,-43.95,8.02),(.87,.041,.91)))
             iron.append(((a,-43.9,7.94),(.083,.064,.97)))
+        # Interleave passing gates, ribbed storage bays and lit route maps.
+        if i%4==0:
+            iron.append(((x+3.79,-44,1.86),(6.89,.56,3.72)))
+            for j in range(11):
+                roof.append(((x+3.79,-43.61,.31+j*.263),(6.65,.23,.108)))
+            panels.append(((x+3.79,-43.47,3.35),(6.64,.14,.084)))
+            for j in range(5):
+                sodium.append(((x+1.23+j*.368,-43.46,3.13),(.211,.15,.13)))
+            continue
+        if i%4==2:
+            roof.append(((x+3.79,-44,2.07),(6.29,.51,3.03)))
+            iron.append(((x+3.79,-43.63,2.07),(6.03,.25,2.82)))
+            for j in range(5):
+                a=x+1.54+j*1.19
+                h=1.84+.29*(j>=2)
+                lamps.append(((a,-43.46,h),(.181,.097,.181)))
+                if j<4:
+                    panels.append(((a+.59,-43.45,h),(1.09,.074,.039)))
+                panels.append(((a,-43.45,h-.236),(.51,.04,.051)))
+            sodium.append(((x+3.22,-43.44,2.88),(4.08,.07,.11)))
+            continue
         for j in range(3):
             a=x+1.5+j*2.23
             roof.append(((a,-44.5,1.66),(1.99,1.24,3.32)))
