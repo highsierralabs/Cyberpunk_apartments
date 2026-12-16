@@ -5,7 +5,7 @@ status: ready
 depends_on: [T05]
 owns: []
 reads: [architecture.md, AGENTS.md, contracts/**, kit/**]
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 # T06 — Final art direction
@@ -46,6 +46,7 @@ Rebuild in task scratch with fixed inputs. Preserve known-good results until rep
 
 - [x] 2026-12-15 Defined scope for approval.
 - [x] 2026-12-15 Opened list from isolated preview renders. T01 preview0 clips roof at its top, preview1 crosses lower door numbers with a handrail. Preserve the rooftop silhouette and move the landing lens upstairs. T03 signs1 cuts leftmost bubbles. Keep all whiskers and emitter rings in the full koi view. Check the pale fin lines for lost detail after bloom. T00 fixture shows strong pixel noise on large surfaces. Check legibility at viewing distance.
+- [x] 2026-12-16 Review the dark rooftop and lack of depth lighting on the roof tanks, clipped pink sliver below. Watch the balcony right edge and lamp crop, the stair near the projection and the café fascia near the opening boundary. The distant towers could use sparse decorative light and shape variation at street and roof height. Retain calm negative space behind the koi.
 - [ ] M1
 - [ ] M2 and acceptance
 

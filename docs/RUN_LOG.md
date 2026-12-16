@@ -72,6 +72,7 @@ Only the orchestrator writes this record. Read go-codex-go, [the design](../arch
 | 23:59:30 | T00 Full-length scratch timeline and compositor probes passed. | 18 | 4% |
 | 12-16 00:09:43 | T03 / T01 Independent module builds passed at 00:09:28 and 00:09:32. Checked stair, landing and rooftop, storefront fit, both holograms and reflections in combined preview. | 28 | 4% |
 | 12-16 00:14:14 | T02 Café and occupants isolated check passed, 622 objects. Compared revised wide view and bar, table and reverse-angle studies. | 33 | 5% |
+| 12-16 00:21:54 | T05 Production cut completed at 00:20:09. Release 002023377Z passed. Separate test copy passed, then four output faults detected. | 41 | 5% |
 
 **Waits on the operator**
 
@@ -103,6 +104,7 @@ whatever it was called, and so does a stranger's-eyes pass, marked as testing.
 
 | Round | When | What was reviewed | Reviewer | Model as reported | Findings | Confirmed | Fixed in |
 |---|---|---|---|---|---|---|---|
+| Testing | 2026-12-16 after 00:20:37 | Separate delivery copy, before final polish | Fresh Codex tester | Pending | Pending | | |
 
 ## Decisions made for the operator
 
