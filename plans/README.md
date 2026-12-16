@@ -14,6 +14,7 @@ owns: [architecture.md, AGENTS.md, CLAUDE.md, docs/GOVERNANCE.md, docs/RUN_LOG.m
 | T05 | [Photography and edit](T05-integration.md) | production/**, delivery/** | T01, T02, T03, T04 |
 | T06 | [Final art direction](T06-polish.md) | Plan only, exclusive polish window | T05 |
 | T07 | [Showcase and release](T07-release.md) | README.md, docs/BUILD.md, docs/screenshots/**, THIRD_PARTY.md | T06 |
+| T08 | [Animated edition](T08-motion.md) | motion/**, animated/** | T07 |
 
 Start T00 alone after approval. Freeze interfaces, then schedule T01–T04 across available slots. T05 assembles and checks the production files. A fresh tester uses an isolated copy. T06 works alone before review. T07 packages the reviewed work. RUN closes evidence and releases.
 
