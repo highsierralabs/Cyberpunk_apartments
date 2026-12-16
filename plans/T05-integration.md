@@ -1,11 +1,11 @@
 ---
 id: T05-integration
 title: Photography and edit
-status: ready
+status: done
 depends_on: [T01, T02, T03, T04]
 owns: [production/**, delivery/**]
 reads: [architecture.md, AGENTS.md, contracts/**, kit/**]
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 # T05 — Photography and edit
@@ -45,16 +45,19 @@ Rebuild in task scratch with fixed inputs. Preserve known-good results until rep
 ## 8. Progress
 
 - [x] 2026-12-15 Defined scope for approval.
-- [ ] M1
-- [ ] M2 and acceptance
+- [x] 2026-12-16 Reconciled isolated views with the combined seam test. Use quadratic mist and two glow radii. A temporary card sequence exercised the complete dissolve and hold cadence before final photography.
+- [x] 2026-12-16 M1. Ten 1280 px proofs in 28.8 s. A second pass recentered the shop and stair, protected the barista’s hair and cup, moved the balcony camera past the leaf cluster and raised the hero view to clear the YUZU lettering. Selected all ten. Full-size validation follows.
+- [x] 2026-12-16 M2. Blender rendered ten 4K frames in 202.25 s. FFmpeg produced a 90-second 2160-frame film and matching 48 kHz stereo track. Task receipt 002022929Z and release 002023377Z passed. Reviewed the stills together and at detail level, nine sets of dissolve samples, zoom and hold. Separate intact copy passed, then checked the faults below.
 
 ## 9. Surprises and discoveries
 
-No execution yet.
+The low left view saw the smaller ad through a rail. A longer, more frontal view separated the two. Use the 3D camera and true wet-surface reflections.
 
 ## 10. Decision log
 
 2026-12-15 — Choose camera positions after assembly so sightlines decide which shots survive.
+
+2026-12-16 — The closing crop uses subpixel cubic perspective sampling before downscaling to avoid single-pixel judder. Horizontal and vertical handles keep eight-second cut spacing.
 
 ## 11. Contract change requests
 
@@ -62,4 +65,11 @@ None.
 
 ## 12. Outcomes and retrospective
 
-Pending acceptance.
+The editable file reopened with 2403 objects, 44 top-level collections, ten cameras and no external paths. The active view is 10-Hero. No listening or hardware playback claim. The rooftop is the darkest shot. A separate tester received a copy with no code.
+
+| Output | Planted fault on an isolated copy | Result | Limit |
+|---|---|---|---|
+| R1 | Switch the saved active camera to Barista | Scene and hash inventory rejected | Inspection carries geometry and visual integrity |
+| R4 | Duplicate the stair over the landing | Gallery rejected, edit rejected wrong shot | Near-duplicates require looking |
+| R5 | Freeze the movie after frame 1759, preserving duration | After restoring gallery the edit rejected hold sample 160 | Transition quality inspected manually |
+| R6 | Silence the soundtrack while retaining stereo | Audio rejected zero RMS and peak | Sound identity requires source inspection |
