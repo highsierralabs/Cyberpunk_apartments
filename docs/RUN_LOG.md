@@ -73,6 +73,8 @@ Only the orchestrator writes this record. Read go-codex-go, [the design](../arch
 | 12-16 00:09:43 | T03 / T01 Independent module builds passed at 00:09:28 and 00:09:32. Checked stair, landing and rooftop, storefront fit, both holograms and reflections in combined preview. | 28 | 4% |
 | 12-16 00:14:14 | T02 Café and occupants isolated check passed, 622 objects. Compared revised wide view and bar, table and reverse-angle studies. | 33 | 5% |
 | 12-16 00:21:54 | T05 Production cut completed at 00:20:09. Release 002023377Z passed. Separate test copy passed, then four output faults detected. | 41 | 5% |
+| 12-16 00:25:05 | T06 Start exclusive polish. First cut pushed privately, tester finished. Deadline 01:55 UTC, floor 01:10 subject to visual exhaustion rule. | 44 | 5% |
+| 12-16 00:39:18 | T06 Visual exhaustion before floor after two passes. Inspected the revised 4K details, ten thumbnails, all transitions and closing frames. No further visible issue to correct. T02, T03, T05, T06 and release receipts passed. | 58 | 5% |
 
 **Waits on the operator**
 
@@ -104,7 +106,7 @@ whatever it was called, and so does a stranger's-eyes pass, marked as testing.
 
 | Round | When | What was reviewed | Reviewer | Model as reported | Findings | Confirmed | Fixed in |
 |---|---|---|---|---|---|---|---|
-| Testing | 2026-12-16 after 00:20:37 | Separate delivery copy, before final polish | Fresh Codex tester | Pending | Pending | | |
+| Testing | 2026-12-16 after 00:20:37 | Separate delivery copy, before final polish | Fresh Codex tester | Session default, exact model pending | Re-rendered all ten views at reduced size. Flagged dim rear tank and sliver, blocky patron hands, repeating structures through 04 and subtle terrain. No source, design or notes seen. Stereo measured only. | Visual points accepted for inspection | T06 |
 
 ## Decisions made for the operator
 
@@ -124,6 +126,7 @@ say in. One line each, with where the reasoning is.
 | I-02 | By 23:33:58 | Original street recording download returned HTTP 429. | One extra request. | Same Commons original with download=1 returned 200 and decoded. |
 | I-03 | 23:55:27 | Café source timestamps regressed during extraction. | One re-extraction. | Reset timestamps from decoded samples, passed under -xerror. |
 | I-04 | Reported by 00:08:47 Dec 16 | A singleton PowerShell array omitted a scratch camera angle in T02. | One test view repeated. | Corrected the array in scratch and preserved the log. No production or receipt impact. |
+| I-05 | 00:31:58 Dec 16 | An informal crop read 04 while Blender was saving it. | Repeated one crop. | Waited for the Saved line, then decoded and inspected the complete frame. |
 
 ## Resumptions
 
